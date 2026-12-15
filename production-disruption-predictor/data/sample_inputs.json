@@ -1,0 +1,71 @@
+[
+  {
+    "scenario": "Nominal Operation",
+    "parameters": {
+      "machine_temperature": 68.0,
+      "vibration_level": 2.4,
+      "operating_hours": 2100.0,
+      "pressure": 6.4,
+      "humidity": 44.0,
+      "power_consumption": 52.0,
+      "maintenance_days": 18,
+      "previous_failures": 0,
+      "production_load": 68.0,
+      "cooling_efficiency": 88.0,
+      "material_availability": 92.0,
+      "machine_age": 3.5,
+      "machine_type": "CNC_Mill",
+      "shift": "Morning",
+      "production_line": "Line_A",
+      "maintenance_status": "On_Schedule",
+      "operator_experience": "Senior",
+      "material_type": "Steel"
+    }
+  },
+  {
+    "scenario": "Elevated Thermal & Load",
+    "parameters": {
+      "machine_temperature": 91.0,
+      "vibration_level": 5.8,
+      "operating_hours": 6200.0,
+      "pressure": 8.9,
+      "humidity": 65.0,
+      "power_consumption": 89.0,
+      "maintenance_days": 62,
+      "previous_failures": 2,
+      "production_load": 89.0,
+      "cooling_efficiency": 64.0,
+      "material_availability": 74.0,
+      "machine_age": 8.5,
+      "machine_type": "Injection_Molder",
+      "shift": "Afternoon",
+      "production_line": "Line_C",
+      "maintenance_status": "Due_Soon",
+      "operator_experience": "Mid_Level",
+      "material_type": "Polymer"
+    }
+  },
+  {
+    "scenario": "Critical Bearing & Overdue Risk",
+    "parameters": {
+      "machine_temperature": 116.0,
+      "vibration_level": 11.5,
+      "operating_hours": 11200.0,
+      "pressure": 11.8,
+      "humidity": 78.0,
+      "power_consumption": 124.0,
+      "maintenance_days": 145,
+      "previous_failures": 5,
+      "production_load": 97.0,
+      "cooling_efficiency": 41.0,
+      "material_availability": 45.0,
+      "machine_age": 15.0,
+      "machine_type": "Hydraulic_Press",
+      "shift": "Night",
+      "production_line": "Line_C",
+      "maintenance_status": "Overdue",
+      "operator_experience": "Junior",
+      "material_type": "Composite"
+    }
+  }
+]

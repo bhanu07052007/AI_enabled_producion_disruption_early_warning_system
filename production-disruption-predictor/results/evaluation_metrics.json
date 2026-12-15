@@ -1,0 +1,283 @@
+{
+  "model_name": "CatBoostClassifier",
+  "best_iteration": 335,
+  "model_params": {
+    "iterations": 1000,
+    "learning_rate": 0.03,
+    "depth": 7,
+    "l2_leaf_reg": 3.0,
+    "loss_function": "Logloss",
+    "random_seed": 42,
+    "verbose": 200,
+    "eval_metric": "AUC",
+    "scale_pos_weight": 1.0,
+    "early_stopping_rounds": 80
+  },
+  "preprocessing_summary": {
+    "initial_rows": 25000,
+    "rows_after_dedup": 25000,
+    "duplicates_removed": 0,
+    "missing_values_detected": {},
+    "target_distribution": {
+      "0": 14799,
+      "1": 10201
+    },
+    "failure_rate": 0.40804,
+    "split_sizes": {
+      "train": 17500,
+      "validation": 3750,
+      "test": 3750
+    },
+    "split_failure_rates": {
+      "train": 0.40805714285714284,
+      "validation": 0.408,
+      "test": 0.408
+    },
+    "extreme_values_train_3iqr": {
+      "maintenance_days": 69,
+      "previous_failures": 1
+    },
+    "categorical_features": [
+      "machine_type",
+      "shift",
+      "production_line",
+      "maintenance_status",
+      "operator_experience",
+      "material_type"
+    ],
+    "numerical_features": [
+      "machine_temperature",
+      "vibration_level",
+      "operating_hours",
+      "pressure",
+      "humidity",
+      "power_consumption",
+      "maintenance_days",
+      "previous_failures",
+      "production_load",
+      "cooling_efficiency",
+      "material_availability",
+      "machine_age"
+    ]
+  },
+  "calibration": {
+    "platt_calibration_applied": false,
+    "raw_brier_score": 0.16609209668794236,
+    "calibrated_brier_score": 0.16604746294740375
+  },
+  "validation_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.76,
+    "precision": 0.7464788732394366,
+    "recall": 0.6235294117647059,
+    "f1_score": 0.6794871794871795,
+    "roc_auc": 0.8238038038038038,
+    "pr_auc": 0.7881443572587699,
+    "brier_score": 0.16428916208856892,
+    "confusion_matrix": [
+      [
+        1896,
+        324
+      ],
+      [
+        576,
+        954
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.7669902912621359,
+        "recall": 0.8540540540540541,
+        "f1-score": 0.8081841432225064,
+        "support": 2220.0
+      },
+      "1": {
+        "precision": 0.7464788732394366,
+        "recall": 0.6235294117647059,
+        "f1-score": 0.6794871794871795,
+        "support": 1530.0
+      },
+      "accuracy": 0.76,
+      "macro avg": {
+        "precision": 0.7567345822507863,
+        "recall": 0.73879173290938,
+        "f1-score": 0.7438356613548429,
+        "support": 3750.0
+      },
+      "weighted avg": {
+        "precision": 0.7586216327088745,
+        "recall": 0.76,
+        "f1-score": 0.7556757820184931,
+        "support": 3750.0
+      }
+    }
+  },
+  "test_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.7584,
+    "precision": 0.7452830188679245,
+    "recall": 0.6196078431372549,
+    "f1_score": 0.6766595289079229,
+    "roc_auc": 0.8155855855855856,
+    "pr_auc": 0.7855756963820835,
+    "brier_score": 0.16609209668794236,
+    "confusion_matrix": [
+      [
+        1896,
+        324
+      ],
+      [
+        582,
+        948
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.7651331719128329,
+        "recall": 0.8540540540540541,
+        "f1-score": 0.8071519795657727,
+        "support": 2220.0
+      },
+      "1": {
+        "precision": 0.7452830188679245,
+        "recall": 0.6196078431372549,
+        "f1-score": 0.6766595289079229,
+        "support": 1530.0
+      },
+      "accuracy": 0.7584,
+      "macro avg": {
+        "precision": 0.7552080953903787,
+        "recall": 0.7368309485956546,
+        "f1-score": 0.7419057542368478,
+        "support": 3750.0
+      },
+      "weighted avg": {
+        "precision": 0.7570343094705103,
+        "recall": 0.7584,
+        "f1-score": 0.75391105969737,
+        "support": 3750.0
+      }
+    }
+  },
+  "test_metrics_recall_focused": {
+    "threshold": 0.4,
+    "accuracy": 0.7490666666666667,
+    "precision": 0.6816779765576805,
+    "recall": 0.7222222222222222,
+    "f1_score": 0.7013646461440812,
+    "roc_auc": 0.8155855855855856,
+    "pr_auc": 0.7855756963820835,
+    "brier_score": 0.16609209668794236,
+    "confusion_matrix": [
+      [
+        1704,
+        516
+      ],
+      [
+        425,
+        1105
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.8003757632691404,
+        "recall": 0.7675675675675676,
+        "f1-score": 0.7836284203265118,
+        "support": 2220.0
+      },
+      "1": {
+        "precision": 0.6816779765576805,
+        "recall": 0.7222222222222222,
+        "f1-score": 0.7013646461440812,
+        "support": 1530.0
+      },
+      "accuracy": 0.7490666666666667,
+      "macro avg": {
+        "precision": 0.7410268699134104,
+        "recall": 0.7448948948948949,
+        "f1-score": 0.7424965332352965,
+        "support": 3750.0
+      },
+      "weighted avg": {
+        "precision": 0.7519470662908648,
+        "recall": 0.7490666666666667,
+        "f1-score": 0.7500648004600802,
+        "support": 3750.0
+      }
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "vibration_level",
+      "importance": 13.006959529040103
+    },
+    {
+      "feature": "production_load",
+      "importance": 10.11521586558366
+    },
+    {
+      "feature": "machine_temperature",
+      "importance": 9.441631344223119
+    },
+    {
+      "feature": "operating_hours",
+      "importance": 8.383992075391712
+    },
+    {
+      "feature": "maintenance_status",
+      "importance": 7.448777954542357
+    },
+    {
+      "feature": "maintenance_days",
+      "importance": 6.994981009103539
+    },
+    {
+      "feature": "previous_failures",
+      "importance": 6.722810427373573
+    },
+    {
+      "feature": "machine_age",
+      "importance": 6.700417032782707
+    },
+    {
+      "feature": "cooling_efficiency",
+      "importance": 6.016589751815573
+    },
+    {
+      "feature": "operator_experience",
+      "importance": 5.165410318714824
+    },
+    {
+      "feature": "shift",
+      "importance": 3.6599249816721033
+    },
+    {
+      "feature": "power_consumption",
+      "importance": 3.4986806737781895
+    },
+    {
+      "feature": "production_line",
+      "importance": 3.062760727113728
+    },
+    {
+      "feature": "material_type",
+      "importance": 2.383198958248788
+    },
+    {
+      "feature": "pressure",
+      "importance": 2.2806455619765704
+    },
+    {
+      "feature": "machine_type",
+      "importance": 1.8576026030060535
+    },
+    {
+      "feature": "humidity",
+      "importance": 1.8297236723057695
+    },
+    {
+      "feature": "material_availability",
+      "importance": 1.4306775133276284
+    }
+  ]
+}
